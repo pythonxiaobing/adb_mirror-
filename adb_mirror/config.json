@@ -1,0 +1,16 @@
+{
+  "pixfmt": "auto",
+  "pixfmt_map": {
+    "Coolpad 5109|320x480": "RGBA"
+  },
+  "fps": 60.0,
+  "collect": "auto",
+  "zoom": 0.0,
+  "rotate": 0,
+  "page": 0,
+  "uinput": true,
+  "touch_ic": "auto",
+  "adb": "",
+  "anti_sleep": true,
+  "serial": "Coolpad-5109"
+}
